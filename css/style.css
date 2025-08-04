@@ -61,7 +61,8 @@ main {
   padding: 32px 72px;
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-evenly;
+  gap: 20px;
+  justify-content: center;
 }
 
 nav button {
@@ -80,7 +81,7 @@ nav button {
   border-radius: 8px;
 }
 .card {
-    justify-content: space-between;
+    justify-content: space-evenly;
 }
 .card-footer {
   font-size: 14px;
@@ -132,7 +133,7 @@ text {
 }
 #trending {
     display: flex;
-    gap: 10px;
+    gap: 25px;
     justify-content: center;
     align-items: center;
 }
